@@ -1,0 +1,72 @@
+/* Write your CSS here */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffd569;
+  background-size: cover;
+  height: 100%;
+  padding: 10px;
+}
+
+.FruitsCounter-card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  background-size: cover;
+  height: 100vh;
+  padding: 10px;
+  margin: 35px;
+  border-radius: 15px;
+}
+
+.heading {
+  font-family: 'loobster';
+  font-size: 45px;
+  color: #000000;
+  font-weight: bold;
+  font-style: oblique;
+  padding: 10px;
+}
+
+.Fruits-image {
+  width: 35vw;
+  height: 55vh;
+  padding: 10px;
+}
+
+.button {
+  background-color: #007bff;
+  background-size: cover;
+  height: 40px;
+  width: 100px;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  margin-left: 45px;
+}
+
+@media screen AND (max-width: 576px) {
+    .Fruits-container{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+}
